@@ -1,14 +1,14 @@
 const certificates = [
   {
     mark: "VC",
-    title: "Visual Computing",
-    detail: "A deeper dive into graphics, visualization, and the techniques that turn math into things you can see.",
+    title: "Certificate in Visual Computing",
+    detail: "Additional certificate earned alongside my B.S. in Computer Science.",
     color: "from-orange-300/15 to-amber-500/[0.04]",
   },
   {
     mark: "SD",
-    title: "Software Development",
-    detail: "Focused study in designing, building, and maintaining software as a complete engineering practice.",
+    title: "Certificate in Software Development",
+    detail: "Additional certificate earned alongside my B.S. in Computer Science.",
     color: "from-teal-300/15 to-emerald-500/[0.04]",
   },
 ];
@@ -30,7 +30,8 @@ export default function Education() {
               <span className="font-serif text-3xl font-bold text-orange-100">3.98</span>
             </div>
           </div>
-          <p className="mt-5 max-w-3xl leading-relaxed text-stone-400">I got to explore a broad range of computer science, then lean into two areas I kept coming back to: how software is built and how computers create visual worlds.</p>
+            <p className="mt-5 max-w-3xl leading-relaxed text-stone-400">Alongside my degree, I also earned two additional certificates, in Visual Computing and Software Development.</p>
+            <p className="mt-7 mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-orange-200">Additional certificates earned</p>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {certificates.map((certificate) => (
               <article key={certificate.title} className={`rounded-2xl border border-stone-700/60 bg-gradient-to-br ${certificate.color} p-5`}>
