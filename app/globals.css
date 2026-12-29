@@ -4,13 +4,19 @@
 
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
   margin: 0;
-  background: radial-gradient(1000px 500px at 8% -15%, rgba(37, 99, 235, 0.25), transparent),
-    radial-gradient(900px 500px at 92% -10%, rgba(14, 165, 233, 0.2), transparent),
-    #0b1020;
+  background:
+    radial-gradient(ellipse 60rem 38rem at 5% 0%, rgba(199, 105, 58, 0.16), transparent 70%),
+    radial-gradient(ellipse 50rem 34rem at 95% 14%, rgba(45, 130, 118, 0.14), transparent 72%),
+    linear-gradient(rgba(226, 232, 240, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(226, 232, 240, 0.018) 1px, transparent 1px),
+    #101418;
+  background-size: auto, auto, 48px 48px, 48px 48px, auto;
+  color: #e8e7e2;
 }
 
 @layer components {
@@ -19,14 +25,30 @@ body {
   }
 
   .section-title {
-    @apply mb-5 text-2xl font-bold md:text-3xl;
+    @apply mb-5 text-2xl font-bold tracking-tight text-stone-100 md:text-3xl;
   }
 
   .card {
-    @apply rounded-2xl border border-slate-700/70 bg-slate-900/60 p-5 shadow-lg shadow-black/20;
+    @apply rounded-2xl border border-stone-700/60 bg-[#171c20]/90 p-5 shadow-xl shadow-black/25;
+    backdrop-filter: blur(14px);
   }
 
   .pill {
-    @apply rounded-full border border-sky-500/40 bg-sky-500/10 px-3 py-1 text-sm text-sky-200;
+    @apply rounded-full border border-orange-300/25 bg-orange-300/[0.08] px-3 py-1 text-sm text-orange-100;
   }
+
+  .about-copy p {
+    @apply mb-5 text-[1.05rem] leading-8 text-stone-300;
+  }
+}
+
+::selection {
+  background: rgba(224, 132, 78, 0.35);
+  color: white;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #f2a879;
+  outline-offset: 3px;
 }
